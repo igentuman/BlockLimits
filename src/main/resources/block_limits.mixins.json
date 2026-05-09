@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "igentuman.block_limits.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "block_limits.refmap.json",
+  "mixins": [
+  ],
+  "server": [
+
+  ],
+  "client": [
+
+  ],
+  "minVersion": "0.8"
+}

@@ -1,0 +1,9 @@
+{
+  "block_limits.tooltip.chunk_limit": "Max per chunk: %s",
+  "block_limits.tooltip.claim_limit": "Max per claim: %s",
+  "block_limits.tooltip.adjacency_header": "Cannot be placed next to:",
+  "block_limits.tooltip.adjacency_entry": "  \u2022 %s",
+  "block_limits.message.chunk_limit_reached": "[BlockLimits] Chunk limit reached: max %s of %s",
+  "block_limits.message.claim_limit_reached": "[BlockLimits] Claim limit reached: max %s of %s",
+  "block_limits.message.adjacency_blocked": "[BlockLimits] Cannot be placed next to %s"
+}
